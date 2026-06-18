@@ -1,0 +1,7 @@
+interface:
+  display_name: "研究规划与项目执行"
+  short_description: "把产品想法或研究报告转成可测试的 Codex 开发计划并分阶段执行"
+  brand_color: "#35C79A"
+  default_prompt: "使用 $research-plan-execute 阅读当前项目和研究资料，生成项目简报、研究报告与执行计划，然后分阶段开发、测试并更新进度文档。"
+policy:
+  allow_implicit_invocation: true
